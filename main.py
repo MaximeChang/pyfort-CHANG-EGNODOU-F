@@ -1,16 +1,39 @@
-# This is a sample Python script.
+import random
+def factorielle(n):
+    resultat=1
+    if n < 0:
+        return("Donner un autre entier")
+    else :
+        for i in range(1,n+1):
+            resultat*=i
+    return resultat
+print(factorielle(4))
 
-# Press Maj+F10 to execute it or replace it with your code.
-# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+def epreuve_math_factorielle():
+    n=random.randint(1, 10)
+    print("Epreuve de mathématique: Calculer la fonctorielle de" +str(n) + ".")
+    resultat_1=factorielle(n)
+    resultat=int(input("Votre réponse: "))
+    if resultat == resultat_1:
+        print("Correct! Vous gagnez une clé")
+        return True
+    else:
+        print("Perdu, Essayer encore une fois ")
+        return False
+
+def resoudre_equation_lineaire():
+    a=random.randint(1,10)
+    b=random.randint(1,10)
+    solution=-b/a
+    return(a,b,solution)
+
+def epreuve_math_equation():
+    a, b, solution = resoudre_equation_lineaire()
+    print("Epreuve de mathématique: Résoudre l'équation de " + str(a) + "x" + str(b) + "= 0")
+    equation=epreuve_math_equation()
+    if equation == resoudre_equation_lineaire():
+        return True
+    else:
+        return False
 
 
-def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
-
-
-# Press the green button in the gutter to run the script.
-if __name__ == '__main__':
-    print_hi('PyCharm')
-
-# See PyCharm help at https://www.jetbrains.com/help/pycharm/
