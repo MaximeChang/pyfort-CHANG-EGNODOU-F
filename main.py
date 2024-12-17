@@ -30,10 +30,13 @@ def resoudre_equation_lineaire():
 def epreuve_math_equation():
     a, b, solution = resoudre_equation_lineaire()
     print("Epreuve de mathématique: Résoudre l'équation de " + str(a) + "x" + str(b) + "= 0")
+    reponse=int(input("Quelle est la valeur de x ? "))
     equation=epreuve_math_equation()
     if equation == resoudre_equation_lineaire():
         return True
     else:
         return False
+epreuve_math_equation()
+
 
 
