@@ -7,7 +7,6 @@ def factorielle(n):
         for i in range(1,n+1):
             resultat*=i
     return resultat
-print(factorielle(4))
 
 def epreuve_math_factorielle():
     n=random.randint(1, 10)
@@ -33,9 +32,44 @@ def epreuve_math_equation():
     reponse=int(input("Quelle est la valeur de x ? "))
     equation=epreuve_math_equation()
     if equation == resoudre_equation_lineaire():
+        print("Correct! Vous gagnez une clé")
         return True
     else:
+        print("Perdu, Essayer encore une fois ")
         return False
 
+def est_premier(n):
+    for i in range(2,n):
+        if n%i==0:
+            return False
+        return True
+def premier_plus_proche(n):
+    res=1
+    if est_premier(n):
+        return n
+    return premier_plus_proche(n + 1)
 
+def epreuve_math_premier():
+    n=random.randint(10,20)
+    print("Epreuve de mathématique: Trouver le nombre premier le plus proche de " + str(n) + ".")
+    result=premier_plus_proche(n)
+    reponse=int(input("Votre réponse :"))
+    if reponse==result:
+        print("Correct! Vous gagnez une clé")
+        return True
+    else:
+        print("Perdu, Essayer encore une fois ")
+        return False
+
+def epreuve_roulette_mathematique():
+    n=random.randint(1,20)
+
+    print("Calculez le résultat en combinant ces nombres avec une addition ")
+    reponse=int(input("Votre réponse : "))
+
+        print("Correct! Vous gagnez une clé")
+        return True
+    else:
+        print("Perdu, Essayer encore une fois ")
+        return False
 
