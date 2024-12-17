@@ -62,10 +62,16 @@ def epreuve_math_premier():
         return False
 
 def epreuve_roulette_mathematique():
-    n=random.randint(1,20)
-
+    nombre=[random.randint(1,20) for _ in range(5)]
+    operation=random.choice(["addition","soustraction","multiplication"])
     print("Calculez le résultat en combinant ces nombres avec une addition ")
     reponse=int(input("Votre réponse : "))
+    if operation=="addition":
+
+    elif operation=="soustraction":
+
+    elif operation=="multiplication":
+
 
         print("Correct! Vous gagnez une clé")
         return True
@@ -73,3 +79,4 @@ def epreuve_roulette_mathematique():
         print("Perdu, Essayer encore une fois ")
         return False
 
+def epreuve_math():
