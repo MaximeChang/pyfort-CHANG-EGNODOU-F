@@ -67,14 +67,14 @@ def epreuve_roulette_mathematique():
     print("Nombre sur la roulette:"+str(nombre))
     print("Calculez le résultat en combinant ces nombres avec une "+operation)
     reponse=int(input("Votre réponse : "))
-    bonne_reponse=
+    bonne_reponse=None
     if operation=="addition":
         bonne_reponse+=nombre
     elif operation=="soustraction":
         bonne_reponse=nombre[0]
 
         bonne_reponse-= nombre
-    else operation == "multiplication" :
+    else operation == "multiplication":
         bonne_reponse=1
 
         bonne_reponse *= nombre
