@@ -64,15 +64,23 @@ def epreuve_math_premier():
 def epreuve_roulette_mathematique():
     nombre=[random.randint(1,20) for _ in range(5)]
     operation=random.choice(["addition","soustraction","multiplication"])
-    print("Calculez le résultat en combinant ces nombres avec une addition ")
+    print("Nombre sur la roulette:"+str(nombre))
+    print("Calculez le résultat en combinant ces nombres avec une "+operation)
     reponse=int(input("Votre réponse : "))
+    bonne_reponse=
     if operation=="addition":
-
+        bonne_reponse+=nombre
     elif operation=="soustraction":
+        bonne_reponse=nombre[0]
 
-    elif operation=="multiplication":
+        bonne_reponse-= nombre
+    else operation == "multiplication" :
+        bonne_reponse=1
+
+        bonne_reponse *= nombre
 
 
+    if reponse==bonne_reponse:
         print("Correct! Vous gagnez une clé")
         return True
     else:
