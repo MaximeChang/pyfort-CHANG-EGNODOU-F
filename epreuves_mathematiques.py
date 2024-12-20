@@ -2,7 +2,7 @@ import random
 def factorielle(n):
     resultat=1
     if n < 0:
-        return("Donner un autre entier")
+        return("Donner un autre entier:")
     else :
         for i in range(1,n+1):
             resultat*=i
@@ -15,10 +15,8 @@ def epreuve_math_factorielle():
     resultat=int(input("Votre réponse: "))
     if resultat == resultat_1:
         print("Correct! Vous gagnez une clé")
-        return True
     else:
         print("Perdu, Essayer encore une fois ")
-        return False
 
 def resoudre_equation_lineaire():
     a=random.randint(1,10)
@@ -28,15 +26,13 @@ def resoudre_equation_lineaire():
 
 def epreuve_math_equation():
     a, b, solution = resoudre_equation_lineaire()
-    print("Epreuve de mathématique: Résoudre l'équation de " + str(a) + "x" + str(b) + "= 0")
+    print("Epreuve de mathématique: Résoudre l'équation de " + str(a) + "x" + "+" + str(b) + "= 0")
     reponse=int(input("Quelle est la valeur de x ? "))
     equation=epreuve_math_equation()
     if equation == resoudre_equation_lineaire():
         print("Correct! Vous gagnez une clé")
-        return True
     else:
         print("Perdu, Essayer encore une fois ")
-        return False
 
 def est_premier(n):
     for i in range(2,n):
@@ -56,35 +52,32 @@ def epreuve_math_premier():
     reponse=int(input("Votre réponse :"))
     if reponse==result:
         print("Correct! Vous gagnez une clé")
-        return True
     else:
         print("Perdu, Essayer encore une fois ")
-        return False
 
 def epreuve_roulette_mathematique():
-    nombre=[random.randint(1,20) for _ in range(5)]
-    operation=random.choice(["addition","soustraction","multiplication"])
-    print("Nombre sur la roulette:"+str(nombre))
-    print("Calculez le résultat en combinant ces nombres avec une "+operation)
-    reponse=int(input("Votre réponse : "))
-    bonne_reponse=None
-    if operation=="addition":
-        bonne_reponse+=nombre
-    elif operation=="soustraction":
-        bonne_reponse=nombre[0]
-
-        bonne_reponse-= nombre
-    else operation == "multiplication":
-        bonne_reponse=1
-
-        bonne_reponse *= nombre
-
-
-    if reponse==bonne_reponse:
+    nombres = [random.randint(1, 20) for _ in range(5)]
+    operation = random.choice(["addition", "soustraction", "multiplication"])
+    print("Nombre sur la roulette:" + str(nombres))
+    print("Calculez le résultat en combinant ces nombres avec une " + operation)
+    reponse = int(input("Votre réponse : "))
+    bonne_reponse = None
+    if operation == "addition":
+        bonne_reponse = sum(nombres)
+    elif operation == "soustraction":
+        bonne_reponse = nombres[0]
+        for nombre in nombres[1:]:
+            bonne_reponse -= nombres
+    elif operation == "multiplication":
+            bonne_reponse = 1
+            for nombre in nombres:
+                bonne_reponse *= nombre
+    if reponse == bonne_reponse:
         print("Correct! Vous gagnez une clé")
-        return True
     else:
         print("Perdu, Essayer encore une fois ")
-        return False
 
 def epreuve_math():
+    epreuves=[epreuve_math_factorielle(),epreuve_math_equation(),epreuve_math_premier(),epreuve_roulette_mathematique()]
+    epreuve=random.choice(epreuves)
+    return epreuve()
