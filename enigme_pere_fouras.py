@@ -28,6 +28,6 @@ def enigne_pere_fouras():
         if nb_tentatives!=0 :
             print("La réponse est incorrect, il vous reste {} essai".format(nb_tentatives))
         else:
-            print("Vous avez perdu, vous n'avez plus de tentative. La solution était :{}" .format(solution))
+            print("Vous avez perdu, vous n'avez plus de tentative. La solution était :  {}" .format(solution))
             return False
 print(enigne_pere_fouras())
