@@ -17,17 +17,27 @@ def bonneteau():
     tentatives = 2
     cle = random.choice(gobelets)
     while tentatives > 0:
+        jeu_valide = False
         print("Vous avez {} tentative(s)".format(tentatives))
-        jeu = str(input("Faites votre choix : "))
-        if ord(jeu) > 96 or ord(jeu) < 123:
+        while not jeu_valide:
+            jeu = str(input("Faites votre choix : "))
+            if not (97 <= ord(jeu) <= 99 or 65 <= ord(jeu) <= 67):
+                print("Vous avez sélectionné un gobelet inexistant. Veuillez choisir un gobelet existant.")
+            else:
+                jeu_valide = True
+        if 97 <= ord(jeu) <= 122:
             maj = ord(jeu) - 32
             jeu = chr(maj)
         if cle == jeu:
-            print("Bien joués courageux avanturiers, vous avez trouvé la clé !")
+            print("Bien joué courageux avanturiers, vous avez trouvé la clé !")
             return True
         else:
-            print("Dommage, ce n'était pas le bon gobelet. Il ne vous retse qu'une seule tentative.")
-            tentatives -= 1
+            if tentatives == 2:
+                print("Dommage, ce n'était pas le bon gobelet. Il ne vous reste qu'une seule tentative.")
+                tentatives -= 1
+            elif tentatives == 1:
+                print("Dommage, ce n'était pas le bon gobelet. Vous n'avez plus de tentatives")
+                tentatives -= 1
     if tentatives == 0:
         print("Vous avez échouez chers avanturiers, vous avez atteint le nombre de tentatives autorisées. Le bon gobelet était :", cle)
         return False
@@ -48,7 +58,11 @@ def jeu_lance_des():
         if de_maitre[0] == 6 or de_maitre[1] == 6 :
             print("Quel dommage chers avanturiers, le maître du jeu a remporté la partie. Vous remporterez la clé une prochaine fois.")
             return False
-        print("Aucun 6 obtenu, on passe au prochain essai.")
+        print("Aucun 6 obtenu, on passe au prochain essai.\n")
     print("Aucun joueur n'a obtenu un 6 après trois essais, malheuresement c'est un match nul. Vous remporterez la clé une prochaine fois.")
     return False
 
+def epreuve_hasard():
+    epreuves = [bonneteau, jeu_lance_des]
+    epreuve = random.choice(epreuves)
+    epreuve()
