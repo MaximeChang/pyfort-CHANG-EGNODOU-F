@@ -78,6 +78,6 @@ def epreuve_roulette_mathematique():
         print("Perdu, Essayer encore une fois ")
 
 def epreuve_math():
-    epreuves=[epreuve_math_factorielle(),epreuve_math_equation(),epreuve_math_premier(),epreuve_roulette_mathematique()]
+    epreuves=[epreuve_math_factorielle,epreuve_math_equation,epreuve_math_premier,epreuve_roulette_mathematique]
     epreuve=random.choice(epreuves)
     return epreuve()

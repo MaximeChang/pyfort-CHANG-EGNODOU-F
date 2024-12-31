@@ -17,6 +17,7 @@ def salle_De_Tresor():
     print("Voici vos 3 premiers indices :")
     for i in range(3):
 
+
         compteur_essais=3
         reponse_correct=False
 
