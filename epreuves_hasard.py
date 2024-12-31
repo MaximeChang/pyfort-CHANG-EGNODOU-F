@@ -18,19 +18,23 @@ def bonneteau():
     cle = random.choice(gobelets)
     while tentatives > 0:
         jeu_valide = False
-        print("Vous avez {} tentative(s)".format(tentatives))
+        print("Vous avez {} tentative(s)\n".format(tentatives))
+
         while not jeu_valide:
             jeu = str(input("Faites votre choix : "))
             if not (97 <= ord(jeu) <= 99 or 65 <= ord(jeu) <= 67):
-                print("Vous avez sélectionné un gobelet inexistant. Veuillez choisir un gobelet existant.")
+                print("Vous avez sélectionné un gobelet inexistant. Veuillez choisir un gobelet existant.\n")
             else:
                 jeu_valide = True
+
         if 97 <= ord(jeu) <= 122:
             maj = ord(jeu) - 32
             jeu = chr(maj)
+
         if cle == jeu:
             print("Bien joué courageux avanturiers, vous avez trouvé la clé !")
             return True
+
         else:
             if tentatives == 2:
                 print("Dommage, ce n'était pas le bon gobelet. Il ne vous reste qu'une seule tentative.")
@@ -65,4 +69,4 @@ def jeu_lance_des():
 def epreuve_hasard():
     epreuves = [bonneteau, jeu_lance_des]
     epreuve = random.choice(epreuves)
-    epreuve()
+    return epreuve()
