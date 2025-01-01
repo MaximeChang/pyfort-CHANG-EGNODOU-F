@@ -52,11 +52,13 @@ class Player(Entity):
         super().__init__("player",0,0)
 
 class NPC(Entity):
-    def __init__(self,name):
+    def __init__(self,name,dialog):
         super().__init__(name,0,0)
+        self.dialog=dialog
         self.points=[]
         self.name=name
         self.current_point=0
+
 
 
 

@@ -15,8 +15,8 @@ class AnimateSprite(pygame.sprite.Sprite):
         }
         self.speed = 2
     def change_animation(self,name):
-        self.image=self.images[name][self.animation_index]
-        self.image.set_colorkey(0,0)
+        self.images=self.images[name][self.animation_index]
+        self.images.set_colorkey(0,0)
         self.clock+=self.speed*8
 
         if self.clock>=100:

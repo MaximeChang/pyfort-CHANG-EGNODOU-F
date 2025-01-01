@@ -34,7 +34,13 @@ class MapManager:
             Portal(from_world="world", origin_point="enter_house2", target_world="house2", teleport_point="spawn_house"),
             Portal(from_world = "world", origin_point = "enter_donjon", target_world = "donjon", teleport_point = "spawn_donjon"),
         ],npcs=[
-            NPC("Pere_fouras")
+            NPC("Accueil",dialog=["Bienvenue dans Fort Boyard", "Vous allez être confronté a plusieurs épreuve","Bonne chance"]),
+            NPC("Epreuve_math",dialog=["Vous êtes actuellement à la première épreuve du fort boyard", "Vous aurez une série de question par rapport au mathématique", "Vous êtes prêt", "C'est parti!"]),
+            NPC("Epreuve_hasard",dialog=["Bravo,vous avez réussi a passé la première épreuve", "Celle ci est un peu plus dur", "Cette fois ci c'est un jeu de hasard ", "Bonne chance "]),
+            NPC("Epreuve_logique",dialog=["Excellent,vous avez reussi ces deux épreuves","Maintenant place au épreve_logique", "Que la chance soit avec toi aventurier"]),
+            NPC("Epreuve_enigme_pere_fouras",dialog=["HOOHHOHO,C'est un aventurier prommeteur que je vois la", "Mais vous ne passerez bien cette épreuve", "Vous êtes prêt", "C'est parti!"]),
+            NPC("Epreuve_final",dialog=["Vous êtes à la dernière épreuve pour gagner fort Boyard", "Vous êtes à quelques pas de la victoire","Que la gloire soit avec vous !"]),
+            NPC("Fin",dialog=["Bravo, à vous jeune aventurier","Vous avez réussi à déjouer toutes les épreuves du jeu de fort Boyard","Bravo à vous","Bonne Année ! "])
         ])
         self.register_map("house",portals=[
             Portal(from_world="house",origin_point="exit_house",target_world="world",teleport_point="enter_house_exit")
@@ -48,6 +54,11 @@ class MapManager:
 
         self.teleport_player("player")
         self.teleport_npcs()
+
+    def check_npc_collision(self,dialog_box):
+        for sprite in self.get_group().sprites():
+            if sprite.feet.colliderect(self.player.rect)and type(sprite)is NPC:
+                dialog_box.execute(sprite.dialog)
 
     def check_collisions(self):
         for portal in self.get_map().portals:
@@ -109,12 +120,6 @@ class MapManager:
     def get_walls(self): return self.get_map().walls
 
     def get_object(self,name): return self.get_map().tmx_data_object_by_name(name)
-
-    def teleport_npcs(self):
-        for map in self.maps:
-            map_data=self.maps[map]
-            npcs=map_data.npcs
-            for npc in npcs:
 
 
     def draw(self):
