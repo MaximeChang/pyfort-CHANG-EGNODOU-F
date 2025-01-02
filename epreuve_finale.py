@@ -2,47 +2,39 @@ import json
 import random
 
 def lire_salle_de_tresor(fichier):
-    with open(fichier, 'r', encoding='utf-8') as f:
-        data = json.load(f)
-    return data
+    with open(fichier, 'r',encoding='utf-8') as f:
+        return json.load(f)
 
 def salle_De_Tresor():
-        chemin_salle='Data/indiceSalle.json'
-        jeu_tv=lire_salle_de_tresor(chemin_salle)
-        annees=list(jeu_tv.keys)
-        annee=random.choice(annees)
-        emission=random.choice(jeu_tv[annee])
-        indices=emission["indices"]
-        mot_code=emission["mot_code"]
-        print("Voici vos premiers indices :")
-        for i in range(3):
-            if i<len(indices):
-                print(f"{i + 1}. {indices[i]}")
-            else:
-                print(f"{i + 1}. (Pas d'indice)")
+    jeu = lire_salle_de_tresor("Data/json_data/indicesSalle.json")
+    jeu_tv = jeu["Fort Boyard"]
+    annee = random.choice(list(jeu_tv.keys()))
+    emission = random.choice(list(jeu_tv[annee].keys()))
+    indices = jeu_tv[annee][emission]["Indices"]
+    mot_code = jeu_tv[annee][emission]["MOT-CODE"].lower()
 
-            indices_index=3
-            compteur_essais=3
-            reponse_correct=False
+    for i in range(3):
+        print(f"- {indices[i]}")
 
-            while compteur_essais>0:
-                reponse=int(input("Votre réponse :"))
-                if reponse==mot_code:
-                    reponse_correct=True
-                else:
-                    compteur_essais-=1
-                if compteur_essais>0:
-                    print("Il vous reste {} essais".format(compteur_essais))
-                    if indices_index<len(indices):
-                        print("Voici vos indices suplémentaires: {} ".format(indices))
-                        indices_index+=1
-                else:
-                    print("Vous avez perdu,")
-                    print("Vous n'avez plus d'essai possible")
-                    print("le mot_code était: {}".format(mot_code))
-                if reponse_correct:
-                    print("Bravo ! Vous avez gagnez bravo à vous ")
-                else:
-                    print("Dommage ! Vous avez échouez ")
+    essais_restants = 3
+    reponse_correcte = False
+
+    while essais_restants > 0 and not reponse_correcte:
+        reponse = input("Entrez votre réponse : ").strip().lower()
+
+        if reponse == mot_code:
+            reponse_correcte = True
+        else:
+            essais_restants -= 1
+            if essais_restants > 0:
+                print(f"Mauvaise réponse. Il vous reste {essais_restants} tentatives.")
+                if essais_restants < len(indices):
+                    print(f"Indice supplémentaire : {indices[3 - essais_restants]}")
+
+    if reponse_correcte:
+        print("Bravo ! Vous avez trouvé le mot-code et gagné une clé !")
+    else:
+        print("Dommage, vous n'avez pas trouvé le mot-code.")
+        print(f"Le mot-code correct était : {mot_code}")
 
 print(salle_De_Tresor())
