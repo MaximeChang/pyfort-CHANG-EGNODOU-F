@@ -22,17 +22,21 @@ class Entity(AnimateSprite):
 
     def save_location(self): self.old_position = self.position.copy()
 
-    def move_player(self, type):
-        self.image = self.images[type]
+    def move_player(self,type):
+        self.image=self.image[type]
         self.image.set_colorkey([0, 0, 0])
-        if type == "up":
-            self.position[1] -= self.speed
-        elif type == "down":
-            self.position[1] += self.speed
-        elif type == "right":
-            self.position[0] += self.speed
-        elif type == "left":
+        if type=="right":
+            self.change_animation("right")
+            self.position[0]+=self.speed
+        elif type=="left":
+            self.change_animation("left")
             self.position[0] -= self.speed
+        elif type=="up":
+            self.change_animation("up")
+            self.position[1] -= self.speed
+        elif type=="down":
+            self.change_animation("down")
+            self.position[1] += self.speed
 
     def update(self):
         self.rect.topleft = self.position
@@ -52,12 +56,20 @@ class Player(Entity):
         super().__init__("player",0,0)
 
 class NPC(Entity):
-    def __init__(self,name,dialog):
+    def __init__(self,name,nb_points,dialog):
         super().__init__(name,0,0)
         self.dialog=dialog
+        self.nb_points=nb_points
         self.points=[]
         self.name=name
         self.current_point=0
+
+
+    def load_points(self,map):
+        for num in range(1,self.nb_points+1):
+            point=map.get_object(f"{self.name}_path{num}")
+            rect=pygame.Rect(point.x,point.y,point.width,point.height)
+            self.points.append(rect)
 
 
 
