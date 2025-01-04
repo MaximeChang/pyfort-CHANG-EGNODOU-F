@@ -1,4 +1,6 @@
+from math import *
 import random
+
 def factorielle(n):
     resultat=1
     if n < 0:
