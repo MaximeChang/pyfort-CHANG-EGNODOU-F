@@ -33,3 +33,353 @@ Leader: Oui
 Resultat: Gagné
 Cles obtenues: 3
 
+Epreuve: 1
+Joueur: maxime
+Profession: dormeur
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: maxime
+Profession: dormeur
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: maxime
+Profession: dormeur
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: maxime
+Profession: dormeur
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 11
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 11
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: 1
+Profession: 1
+Leader: Oui
+Resultat: Perdu
+Cles obtenues: 0
+

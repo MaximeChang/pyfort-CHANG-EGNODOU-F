@@ -21,23 +21,31 @@ def epreuve_math_factorielle():
         return False
 
 
+import random
+
+
 def resoudre_equation_lineaire():
-    a=random.randint(1,10)
-    b=random.randint(1,10)
-    solution=-b/a
-    return(a,b,solution)
+    a = random.randint(1, 10)
+    b = random.randint(1, 10)
+    solution = -b / a
+    return a, b, solution
+
 
 def epreuve_math_equation():
     a, b, solution = resoudre_equation_lineaire()
-    print("Epreuve de mathématique: Résoudre l'équation de " + str(a) + "x" + "+" + str(b) + "= 0")
-    reponse=int(input("Quelle est la valeur de x ? "))
-    equation=epreuve_math_equation()
-    if equation == resoudre_equation_lineaire():
-        print("Correct! Vous gagnez une clé")
+    print("Épreuve de Mathématiques:Résoudre l'équation de "+str(a) +" x" +" +"+str(b)+"=0")
+
+    # Demander la réponse de l'utilisateur
+    reponse = input("Quelle est la valeur de x ? ")
+    solution1 = f"{solution:.1f}"
+
+    # Comparer la réponse avec la solution
+    if reponse == solution1:
+        print("Correct! Vous gagnez une clé.")
         return True
     else:
-        print("Perdu, Essayer encore une fois ")
-        return  False
+        print("Perdu!Vous n'avez gagné aucune clé.")
+        return False
 
 
 def est_premier(n):
@@ -55,7 +63,7 @@ def epreuve_math_premier():
     n=random.randint(10,20)
     print("Epreuve de mathématique: Trouver le nombre premier le plus proche de " + str(n) + ".")
     result=premier_plus_proche(n)
-    reponse=int(input("Votre réponse :"))
+    reponse=float(input("Votre réponse :"))
     if reponse==result:
         print("Correct! Vous gagnez une clé")
         return True
@@ -70,12 +78,13 @@ def epreuve_roulette_mathematique():
     print("Calculez le résultat en combinant ces nombres avec une " + operation)
     reponse = int(input("Votre réponse : "))
     bonne_reponse = None
+
     if operation == "addition":
         bonne_reponse = sum(nombres)
     elif operation == "soustraction":
         bonne_reponse = nombres[0]
         for nombre in nombres[1:]:
-            bonne_reponse -= nombres
+            bonne_reponse -= nombre
     elif operation == "multiplication":
             bonne_reponse = 1
             for nombre in nombres:
