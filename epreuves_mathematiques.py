@@ -10,7 +10,7 @@ def factorielle(n):
 
 def epreuve_math_factorielle():
     n=random.randint(1, 10)
-    print("Epreuve de mathématique: Calculer la fonctorielle de" +str(n) + ".")
+    print("Epreuve de mathématique: Calculer la fonctorielle de " + str(n) + ".")
     resultat_1=factorielle(n)
     resultat=int(input("Votre réponse: "))
     if resultat == resultat_1:

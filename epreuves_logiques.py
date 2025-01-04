@@ -223,3 +223,9 @@ def jeu_tictactoe():
     else:
         print("Aucun joueur n'a gagné, malheuresement c'est un match nul. Vous remporterez la clé une prochaine fois.")
         return None  # Pour le match match nul
+
+
+def epreuve_logique():
+    epreuves = [jeu_nim, jeu_tictactoe]
+    epreuve = random.choice(epreuves)
+    return epreuve()

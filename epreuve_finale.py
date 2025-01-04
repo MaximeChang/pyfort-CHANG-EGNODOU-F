@@ -2,7 +2,7 @@ import json
 import random
 
 def lire_salle_de_tresor(fichier):
-    with open(fichier, 'r',encoding='utf-8') as f:
+    with open(fichier, 'r', encoding='utf-8') as f:
         return json.load(f)
 
 def salle_De_Tresor():
@@ -37,4 +37,3 @@ def salle_De_Tresor():
         print("Dommage, vous n'avez pas trouvé le mot-code.")
         print(f"Le mot correct était : {mot_code}")
 
-print(salle_De_Tresor())
