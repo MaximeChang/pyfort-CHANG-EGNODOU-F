@@ -1,9 +1,9 @@
 import json
 import random
+
 def charger_enigmes(fichier):
-    with open(fichier, 'r', encoding='utf-8') as f:
-        data = json.load(f)
-    return data
+    with open (fichier,"r",encoding='utf-8') as file:
+        return json.load(file)
 
 def enigme_pere_fouras():
     chemin_enigmes='Data/enigmesPF.json'
@@ -11,21 +11,23 @@ def enigme_pere_fouras():
     enigmes = random.choice(liste_de_enigmes)
     question=enigmes['question']
     solution=enigmes['reponse']
-    print("Bienvenu dans Fort Boyard! ")
+    print("Bienvenu dans Fort Boyard, jeune aventurier ! ")
+    print("Vous êtes ici car vous avez réussi chaque épreuve et je vous félicite, mais cette fois ci est un peu différente des autres épreuves")
     print("Vous devez répondre à cette énigme pour avoir une clé! ")
+    print("Bonne chance jeune aventurier ")
+
     print("Voici votre énigme:")
     print(question)
-    nb_tentatives = 3
+    essais_restants = 3
+    while essais_restants > 0:
+        reponse_joueur = input("Votre réponse:").strip().lower()
+        if reponse_joueur == solution:
+            print("Bravo ! C'est la bonne réponse. Vous obtenez une clé !")
+        else:
+            essais_restants -= 1
+            if essais_restants > 0:
+                print(f"Incorrect. Il vous reste {essais_restants} essai(s).")
+            else:
+                print(f"Dommage ! La bonne réponse était : {solution}.")
 
-    while nb_tentatives>0:
-        reponse = input("Votre réponse : ").lower()
-        if reponse==solution:
-            print("Correct! Vous gagnez une clé")
-            return True
-        else:
-            nb_tentatives-=1
-        if nb_tentatives!=0 :
-            print("La réponse est incorrect, il vous reste {} essai".format(nb_tentatives))
-        else:
-            print("Vous avez perdu, vous n'avez plus de tentative. La solution était :  {}" .format(solution))
-            return False
+print(enigme_pere_fouras())

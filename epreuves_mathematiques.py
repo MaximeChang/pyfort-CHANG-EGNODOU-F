@@ -15,8 +15,11 @@ def epreuve_math_factorielle():
     resultat=int(input("Votre réponse: "))
     if resultat == resultat_1:
         print("Correct! Vous gagnez une clé")
+        return True
     else:
         print("Perdu, Essayer encore une fois ")
+        return False
+
 
 def resoudre_equation_lineaire():
     a=random.randint(1,10)
@@ -31,8 +34,11 @@ def epreuve_math_equation():
     equation=epreuve_math_equation()
     if equation == resoudre_equation_lineaire():
         print("Correct! Vous gagnez une clé")
+        return True
     else:
         print("Perdu, Essayer encore une fois ")
+        return  False
+
 
 def est_premier(n):
     for i in range(2,n):
@@ -52,8 +58,10 @@ def epreuve_math_premier():
     reponse=int(input("Votre réponse :"))
     if reponse==result:
         print("Correct! Vous gagnez une clé")
+        return True
     else:
         print("Perdu, Essayer encore une fois ")
+        return False
 
 def epreuve_roulette_mathematique():
     nombres = [random.randint(1, 20) for _ in range(5)]
@@ -74,8 +82,10 @@ def epreuve_roulette_mathematique():
                 bonne_reponse *= nombre
     if reponse == bonne_reponse:
         print("Correct! Vous gagnez une clé")
+        return True
     else:
         print("Perdu, Essayer encore une fois ")
+        return False
 
 def epreuve_math():
     epreuves=[epreuve_math_factorielle,epreuve_math_equation,epreuve_math_premier,epreuve_roulette_mathematique]

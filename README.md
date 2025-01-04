@@ -90,7 +90,7 @@ Nous avons eu beaucoup de mal a faire utiliser le ficher json car c'était notre
 
 Pour finir avec l'épreuve final: 
 Nous devions faire la meme chose mais ce code la nous avons eu plus de difficulté que prévu car le début pour charger le fichier json et meme d'utiliser ces attributs nous avons eu beaucoup de mal 
-Mais avec perseverance et avec l'aide de mon coéquipier nous avons réussi a le faire 
+Mais avec per severance et avec l'aide de mon coéquipier nous avons réussi a le faire 
 
 
 3.Journal de Bord 
