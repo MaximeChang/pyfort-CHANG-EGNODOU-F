@@ -42,6 +42,7 @@ def jeu_nim():
     Êtes-vous prêts à relever le défi des Bâtonnets ? Allez, c'est parti !
     
     """
+    print(regles)
     n = 20
     tour_joueur = True
 
@@ -222,6 +223,7 @@ def jeu_tictactoe():
     Êtes-vous prêts à relever le défi du Morpion ? Allez, c'est parti !
 
         """
+    print(regles)
     grille = initialiser_grille()
     partie_terminee = False
     print("Pour jouer, entrez les coordonnées de votre coup sous forme ligne, colonne (ex: 1,2)")
@@ -245,7 +247,135 @@ def jeu_tictactoe():
         return None  # Pour le match match nul
 
 
+
+#Bataille navale
+
+def suiv(joueur):
+    return (joueur + 1) % 2
+
+def grille_vide():
+    grille = []
+    for i in range(3):
+        ligne = []
+        for j in range(3):
+            ligne.append(" ")
+        grille.append(ligne)
+    return grille
+
+def affiche_grille(grille, message):
+    print(message)
+    for ligne in grille:
+        print("| " + " | ".join(ligne) + " |")
+    print("-" * 13)
+
+def demande_position():
+    position_valide = False
+    while not position_valide:
+        position = input("Entrez la position (ligne,colonne) entre 1 et 3 (ex: 1,2) : ")
+        if "," in position:
+            ligne, colonne = position.split(",")
+            if ligne and colonne:
+                ligne, colonne = int(ligne), int(colonne)
+                if 1 <= ligne <= 3 and 1 <= colonne <= 3:
+                    position_valide = True
+                    return ligne - 1, colonne - 1
+        print("Position invalide. Veuillez réessayer.")
+
+
+def init():
+    grille = grille_vide()
+    for i in range(2):
+        position_valide = False
+        while not position_valide:
+            print("Bateau {}".format(i + 1))
+            ligne, colonne = demande_position()
+            if grille[ligne][colonne] == " ":
+                grille[ligne][colonne] = "B"
+                position_valide = True
+            else:
+                print("Position déjà occupée. Veuillez choisir une autre position.")
+    return grille
+
+
+
+def tour(joueur, grille_tirs_joueur, grille_adversaire):
+    if joueur == 0:
+        print("C'est à votre tour de faire feu !")
+        affiche_grille(grille_tirs_joueur, "Rappel de l'historique des tirs que vous avez effectués :")
+        ligne, colonne = demande_position()
+        if grille_adversaire[ligne][colonne] == "B":
+            print("Touché coulé !\n")
+            grille_adversaire[ligne][colonne] = "x"
+            grille_tirs_joueur[ligne][colonne] = "x"
+        else:
+            print("Dans l'eau...\n")
+            grille_tirs_joueur[ligne][colonne] = "."
+    else:
+        print("C'est le tour du maître du jeu :")
+        ligne, colonne = random.randint(0, 2), random.randint(0, 2)
+        print("Le maître du jeu tire en position {},{}".format(ligne + 1, colonne + 1))
+        if grille_adversaire[ligne][colonne] == "B":
+            print("Touché coulé !\n")
+            grille_adversaire[ligne][colonne] = "x"
+        else:
+            print("Dans l'eau...\n")
+
+
+def gagne(grille_tirs_joueur):
+    cpt = 0
+    for ligne in grille_tirs_joueur:
+        for case in ligne:
+            if case == "x":
+                cpt += 1
+    return cpt == 2
+
+
+def jeu_bataille_navale():
+    regles = """
+        Bienvenue sur cette épreuve, courageux aventuriers ! 
+
+        Le joueur place deux bateaux sur une grille et tente de deviner la position des deux bateaux de son adversaire (le maître du jeu). 
+        Le gagnant est celui qui réussit à toucher tous les bateaux adverses.
+
+        Concentrez-vous, utilisez votre esprit, et surtout, soyez intuitif. 
+        Êtes-vous prêts à relever le défi de la Bataille Navale ? Allez, c'est parti !
+
+        """
+    print(regles)
+    grille_joueur = init()
+    print()
+    affiche_grille(grille_joueur, "Découvrez votre grille de jeu avec vos bateaux :")
+    print()
+
+    grille_maitre = grille_vide()
+    bateaux_places = 0
+    while bateaux_places < 2:
+        ligne, colonne = random.randint(0, 2), random.randint(0, 2)
+        if grille_maitre[ligne][colonne] == " ":
+            grille_maitre[ligne][colonne] = "B"
+            bateaux_places += 1
+
+    grille_tirs_joueur = grille_vide()
+    grille_tirs_maitre = grille_vide()
+
+    joueur = 0  #0 pour le joueur :), 1 pour le maître du jeu :(
+
+    jeu_termine = False
+    while not jeu_termine:
+        tour(joueur, grille_tirs_joueur, grille_maitre if joueur == 0 else grille_joueur)
+        if gagne(grille_tirs_joueur if joueur == 0 else grille_tirs_maitre):
+            if joueur == 0:
+                affiche_grille(grille_tirs_joueur, "Voici la grille finale de vos tirs :")
+                print("Bien joués courageux avanturiers, vous avez vaincu le maître du jeu à la bataille navale ! Vous méritez la clé !")
+                return True
+            else:
+                print("Quel dommage chers avanturiers, le maître du jeu a remporté la partie ! Vous remporterez la clé une prochaine fois...")
+                return False
+        joueur = suiv(joueur)
+
+
+
 def epreuve_logique():
-    epreuves = [jeu_nim, jeu_tictactoe]
+    epreuves = [jeu_nim, jeu_tictactoe, jeu_bataille_navale]
     epreuve = random.choice(epreuves)
     return epreuve()
