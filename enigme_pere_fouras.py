@@ -30,4 +30,3 @@ def enigme_pere_fouras():
             else:
                 print(f"Bien essayer! La bonne réponse était : {solution}.")
 
-print(enigme_pere_fouras())

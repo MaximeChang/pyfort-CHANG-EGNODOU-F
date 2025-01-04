@@ -41,4 +41,4 @@ def salle_De_Tresor():
     else:
         print("Dommage, vous n'avez pas trouvé le mot_caché.")
         print(f"Le mot_caché correct était : {mot_code}")
-print(salle_De_Tresor())
+
