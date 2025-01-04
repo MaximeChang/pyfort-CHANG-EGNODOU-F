@@ -32,6 +32,16 @@ def maitre_retrait(n):
         return n % 4
 
 def jeu_nim():
+    regles = """
+    Bienvenue sur cette épreuve, courageux aventuriers ! 
+    
+    Le joueur et le maître du jeu (IA) retirent à tour de rôle 1, 2 ou 3 bâtonnets d'un total de 20. 
+    Celui qui retire le dernier bâtonnet perd la partie.
+    
+    Concentrez-vous, utilisez votre esprit, et surtout, soyez méthodique. 
+    Êtes-vous prêts à relever le défi des Bâtonnets ? Allez, c'est parti !
+    
+    """
     n = 20
     tour_joueur = True
 
@@ -202,6 +212,16 @@ def initialiser_grille():
 
 
 def jeu_tictactoe():
+    regles = """
+    Bienvenue sur cette épreuve, courageux aventuriers ! 
+
+    Le joueur et le maître du jeu (IA) s’a rontent dans une partie classique de morpion. 
+    Le premier à aligner trois symboles identiques (horizontalement, verticalement, ou en diagonale) gagne la partie.
+
+    Concentrez-vous, utilisez votre esprit, et surtout, soyez stratégique. 
+    Êtes-vous prêts à relever le défi du Morpion ? Allez, c'est parti !
+
+        """
     grille = initialiser_grille()
     partie_terminee = False
     print("Pour jouer, entrez les coordonnées de votre coup sous forme ligne, colonne (ex: 1,2)")
