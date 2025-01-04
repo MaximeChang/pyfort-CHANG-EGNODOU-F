@@ -5,7 +5,7 @@ def introduction():
     Dans ce jeu, le ou les joueurs doivent accomplir des épreuves pour gagner des clés et déverrouiller la salle du trésor.
     L'objectif est de ramasser trois clés pour accéder à la salle du trésor. 
 
-    Cependant, si le joueur échoue à une épreuve, il ne débloquera pas la clé de l'épreuve. S'il n'a pas de clé après avoir accompli toutes les épreuves, il aura perdu le jeu.
+    Cependant, si le joueur échoue à une épreuve, il ne débloquera pas la clé de l'épreuve. La seule manière d'atteindre la salle du trésor est de remporter 3 clés.
 
     Bonne chance, et que l'aventure commence courageux avanturiers !
     """
