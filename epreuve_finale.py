@@ -14,27 +14,27 @@ def salle_De_Tresor():
     mot_code = jeu_tv[annee][emission]["MOT-CODE"].lower()
 
     for i in range(3):
-        print(f"- {indices[i]}")
+        print(f" {indices[i]}")
 
-    essais_restants = 3
+    compteur_essais= 3
     reponse_correcte = False
 
-    while essais_restants > 0 and not reponse_correcte:
-        reponse = input("Entrez votre réponse : ").strip().lower()
+    while compteur_essais > 0 and not reponse_correcte:
+        reponse = input("Entrez votre réponse : ").strip()
 
         if reponse == mot_code:
             reponse_correcte = True
         else:
-            essais_restants -= 1
-            if essais_restants > 0:
-                print(f"Mauvaise réponse. Il vous reste {essais_restants} tentatives.")
-                if essais_restants < len(indices):
-                    print(f"Indice supplémentaire : {indices[3 - essais_restants]}")
+            compteur_essais -= 1
+            if compteur_essais > 0:
+                print(f"Mauvaise réponse. Il vous reste {compteur_essais} tentatives.")
+                if compteur_essais< len(indices):
+                    print(f"Indice supplémentaire : {indices[compteur_essais]}")
 
     if reponse_correcte:
         print("Bravo ! Vous avez trouvé le mot-code et gagné une clé !")
     else:
         print("Dommage, vous n'avez pas trouvé le mot-code.")
-        print(f"Le mot-code correct était : {mot_code}")
+        print(f"Le mot correct était : {mot_code}")
 
 print(salle_De_Tresor())
