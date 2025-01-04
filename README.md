@@ -97,7 +97,7 @@ Mais avec perseverance et avec l'aide de mon coéquipier nous avons réussi a le
 Tout d'abord nous nous sommes répartis les premières fonction comme l'épreuve mathématiques et une autre personne faisait l'épreuve hasard 
 Ensuite suite au dépot intermédiaire nous nous somme répartis plus de tache pendant ces vacances la 
 il y avait une personne qui faisait l'épreuve pere fouras/ l'epreuve final / "mini_jeu_video"
-et une autre epreuve logique/fonction utile et le main 
+et une autre epreuve logique/fonction utile et le main /"mini_jeu_vidéo"
 
 
     
