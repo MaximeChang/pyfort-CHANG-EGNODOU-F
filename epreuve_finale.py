@@ -38,7 +38,9 @@ def salle_De_Tresor():
 
     if reponse_correcte:
         print("Bien jouer ! Vous avez trouvé le mot_caché et vous avez gagné une clé !")
+        return True
     else:
         print("Dommage, vous n'avez pas trouvé le mot_caché.")
         print(f"Le mot_caché correct était : {mot_code}")
+        return False
 

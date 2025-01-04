@@ -383,3 +383,38 @@ Leader: Oui
 Resultat: Perdu
 Cles obtenues: 0
 
+Epreuve: 2
+Joueur: Antoine
+Profession: Etudiant
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 1
+
+Epreuve: 1
+Joueur: Antoine
+Profession: Etudiant
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 2
+
+Epreuve: 3
+Joueur: Antoine
+Profession: Etudiant
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 2
+
+Epreuve: 3
+Joueur: Antoine
+Profession: Etudiant
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 2
+
+Epreuve: 3
+Joueur: Antoine
+Profession: Etudiant
+Leader: Oui
+Resultat: Gagné
+Cles obtenues: 3
+
